@@ -13,3 +13,5 @@ bureaus_base_url = f'https://api.opencnpj.org/01125797000116'
 response = requests.get(url=bureaus_base_url)
 
 print(response.json())
+
+executar uvicorn server: uvicorn:main
