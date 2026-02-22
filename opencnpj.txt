@@ -1,0 +1,15 @@
+import requests
+
+# OPENCNPJ URL
+
+## cnpj YNDARA 48512807000130
+
+## cnpj physiocorpusby 30530419000116
+
+
+cnpj = '30530419000116'
+bureaus_base_url = f'https://api.opencnpj.org/01125797000116'
+
+response = requests.get(url=bureaus_base_url)
+
+print(response.json())
